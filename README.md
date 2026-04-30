@@ -14,7 +14,8 @@ AI-powered head measurement and sizing recommendation app. The backend exposes a
 The backend uses FastAPI, Uvicorn, OpenCV, MediaPipe, and NumPy. The current requirements.txt is empty, so install dependencies manually:
 
 ```
-pip install fastapi uvicorn opencv-python mediapipe numpy
+cd FaceDetection-Backend
+pip install -r requirements.txt
 ```
 
 ### Model file
